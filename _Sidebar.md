@@ -6,6 +6,6 @@
 * [User Interface Design Flow](https://github.com/RRamirez92/EventPlus-Wiki/wiki/User-interface-design-flow)
 
 ### User Testing 
-     * [Design Testing](https://github.com/RRamirez92/EventPlus-Wiki/wiki/User-Testing)
-     * [Design Feedback](https://github.com/RRamirez92/EventPlus-Wiki/wiki/Testing-feedback-summary)
+* [Design Testing](https://github.com/RRamirez92/EventPlus-Wiki/wiki/User-Testing)
+* [Design Feedback](https://github.com/RRamirez92/EventPlus-Wiki/wiki/Testing-feedback-summary)
      
