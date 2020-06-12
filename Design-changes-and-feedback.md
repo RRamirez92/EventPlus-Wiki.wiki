@@ -1,5 +1,3 @@
-# Design changes and feedback
-
 ## Design changes
 
 •	Removed redundant and unneeded sections
