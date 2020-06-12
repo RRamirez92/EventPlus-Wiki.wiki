@@ -1,5 +1,8 @@
 ### [Home](https://github.com/RRamirez92/EventPlus-Wiki/wiki)
 
+### Design
+[User Stories](https://github.com/RRamirez92/EventPlus-Wiki/wiki/User-Stories)
+
 ###  Architecture     
 * [Data Model](https://github.com/RRamirez92/EventPlus-Wiki/wiki/Data-Models)
 * [User Interface Design Flow](https://github.com/RRamirez92/EventPlus-Wiki/wiki/User-interface-design-flow)
