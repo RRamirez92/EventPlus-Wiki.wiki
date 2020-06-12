@@ -1,4 +1,3 @@
-# Summary of feedback
 (-> Please note that all testing data is summarized only, individual statements and opinions are not publicly available <-) 
 
 ### Application Tasks
