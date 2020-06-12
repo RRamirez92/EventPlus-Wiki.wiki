@@ -1,4 +1,4 @@
-# User Story
+# User Stories
 
 Below are the data models used by the app and a brief description of each  
 | Data Object | Description  |
