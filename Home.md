@@ -1,6 +1,6 @@
 # Event Plus for IOS
 
-Evention’s registration site services team is creating a mobile app that will help them increase interest in their services and continue to stay competitive. This will allow users to continue to check their registration status, cancel their registration, and update information. Through the app, users can also personalized their own agenda by logging into the email system generated on sign up by EventsAir 3rd party site. 
+Registration site services is creating a mobile app that will help them increase interest in their services and continue to stay competitive. This will allow users to continue to check their registration status, cancel their registration, and update information. Through the app, users can also personalized their own agenda by logging into the email system generated on sign up by a 3rd party site. 
 
 # The app contains the following sections:
 
