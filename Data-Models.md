@@ -6,4 +6,4 @@ Below are the data models used by the app and a brief description of each
 | My Agenda  | All the agenda items that the user it registered for  |
 | User Profile  | The Users entire profile including Email, Password, Agenda Items, and Meta info  |
 
-![](https://user-images.githubusercontent.com/58954079/83309320-cab56d80-a1bd-11ea-9566-26ac7761036e.png)
+![](https://user-images.githubusercontent.com/58954079/85084505-d75c2e80-b189-11ea-952b-fc47ccf3c389.png)
