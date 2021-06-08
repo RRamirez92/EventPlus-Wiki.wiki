@@ -1,4 +1,4 @@
-(-> Please note that all testing data is summarized only, individual statements and opinions are not publicly available <-) 
+(-> Please note that all testing data is summarized only, individual statements and opinions are not publicly available <-)  
 
 ### Application Tasks
 1.	View an agenda item that you have not registered for.
