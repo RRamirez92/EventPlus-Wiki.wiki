@@ -1,5 +1,5 @@
 | Feature | Detail  | Feasability/ Importance |
-| ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | 
 | API for agenda view | Use the provided API to connect json data to application | HIGH/HIGH |
 | DataStore  | Create a database to hold the instance of the data and keep from having to pull api data  | HIGH/HIGH |
 | 3 lines for Agenda instead of 2  | Add an additional line to show Time, details, and Location | HIGH/HIGH |
