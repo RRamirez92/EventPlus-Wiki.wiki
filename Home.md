@@ -12,5 +12,5 @@ Registration site services is creating a mobile app that will help them increase
 
 • Interactive Site – A view that will give the user information about the registration site.
 
-Mockup Designs can be found here: 
+Mockup Designs can be found here:
 https://docs.google.com/document/d/1UtJ2FnsAbilMIRsti43z1qYGIka3Xm3rpJzZ-sTQ9TY/edit?usp=sharing
