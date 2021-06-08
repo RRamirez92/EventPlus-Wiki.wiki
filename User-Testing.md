@@ -6,7 +6,7 @@ Evention’s registration site services team is creating a mobile app that will 
 3.	Add an additional personal agenda item, not listed in the overall agenda.
 4.	View additional details on agenda items.
 ## Design Questions
-1.	What did you feel was most confusing? 
+1.	What did you feel was most confusing?  
 2.	At any point did you feel mislead about the wording of certain items? 
 3.	How long did it take you to accomplish each task?
 4.	What design elements do you feel worked well? 
