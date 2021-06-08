@@ -1,6 +1,6 @@
 ## Design changes
 
-•	Removed redundant and unneeded sections
+•	Removed redundant and unneeded sections 
 
 •	Customized background for a much cleaner look
 
